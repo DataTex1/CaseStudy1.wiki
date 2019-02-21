@@ -1,1 +1,1 @@
-Welcome to the CaseStudy1 wiki!
+Case Study1
