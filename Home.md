@@ -43,7 +43,7 @@ setwd("C:/SMU/doing_data_science/CaseStudy1/CaseStudy1")
 
 #Read in the beers.csv and set to data frame
 
-Beers <- read.csv("Beers.csv", header = TRUE, sep = ",")
+Beers <- read.csv("https://github.com/DataTex1/CaseStudy1/blob/master/Beers.csv", header = TRUE, sep = ",")
 
 
 
@@ -51,7 +51,7 @@ Beers <- read.csv("Beers.csv", header = TRUE, sep = ",")
 
 #Read in the Breweries.csv and set to data frame
 
-Breweries <- read.csv("Breweries.csv", header = TRUE, sep = ",")
+Breweries <- read.csv("https://github.com/DataTex1/CaseStudy1/blob/master/Breweries.csv", header = TRUE, sep = ",")
 
 
 
